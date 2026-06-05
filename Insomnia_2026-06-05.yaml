@@ -1,0 +1,543 @@
+type: collection.insomnia.rest/5.0
+schema_version: "5.1"
+name: TP4 - API E-Commerce
+meta:
+  id: wrk_be08ecfa19334a799deba13e73640407
+  created: 1780671141958
+  modified: 1780671141958
+  description: ""
+collection:
+  - name: TP4 - API E-Commerce Completa
+    meta:
+      id: fld_3442bc064e3e4d3baf8b4696493f120c
+      created: 1780673321444
+      modified: 1780673321444
+      sortKey: -1780673319455
+      description: Colección completa con todos los métodos CRUD para el TP4.
+    children:
+      - name: Categorías
+        meta:
+          id: fld_4580e66baa174dd5974cf126c42f1da3
+          created: 1780673321465
+          modified: 1780673321465
+          sortKey: -1780673319454
+          description: ""
+        children:
+          - url: localhost:3000/api/categorias
+            name: Listar todas
+            meta:
+              id: req_11b1e24b75df428da6f2af42c7522607
+              created: 1780673321467
+              modified: 1780673321467
+              isPrivate: false
+              description: ""
+              sortKey: -1780673319453
+            method: GET
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: localhost:3000/api/categorias/18
+            name: Obtener una
+            meta:
+              id: req_c67a36461ac24e8b958a67a4a0c73ac2
+              created: 1780673321469
+              modified: 1780675145083
+              isPrivate: false
+              description: ""
+              sortKey: -1780673319452
+            method: GET
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: localhost:3000/api/categorias
+            name: Crear
+            meta:
+              id: req_3a217cc1266e4cb986815a8a35a4ecb6
+              created: 1780673321470
+              modified: 1780673388931
+              isPrivate: false
+              description: ""
+              sortKey: -1780673319451
+            method: POST
+            body:
+              mimeType: application/json
+              text: '{"nombre": "Instrumentos Músicales", "descripcion": "Todo para tu
+                hobbie"}'
+            headers:
+              - name: Content-Type
+                value: application/json
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: localhost:3000/api/categorias/125
+            name: Eliminar
+            meta:
+              id: req_c141b222bfca4d28a6af26fa116360b9
+              created: 1780673321472
+              modified: 1780673464747
+              isPrivate: false
+              description: ""
+              sortKey: -1780673319449
+            method: DELETE
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: localhost:3000/api/categorias/5
+            name: Actualizar
+            meta:
+              id: req_ea613331597143569e59a31f73c02c8a
+              created: 1780673321472
+              modified: 1780673432480
+              isPrivate: false
+              description: ""
+              sortKey: -1780673319450
+            method: PUT
+            body:
+              mimeType: application/json
+              text: '{ "descripcion": "Nacionales e Importados"}'
+            headers:
+              - name: Content-Type
+                value: application/json
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+      - name: Productos
+        meta:
+          id: fld_8bddcc40079b4d72a0777b086fe8f6b9
+          created: 1780673321473
+          modified: 1780673321473
+          sortKey: -1780673319448
+          description: ""
+        children:
+          - url: localhost:3000/api/productos
+            name: Listar todos
+            meta:
+              id: req_769c683878fc40428f0da7a59e6ccc86
+              created: 1780673321474
+              modified: 1780673321474
+              isPrivate: false
+              description: ""
+              sortKey: -1780673319447
+            method: GET
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: localhost:3000/api/productos/4
+            name: Obtener uno
+            meta:
+              id: req_1dba01b56c694743a0e14823036daa4b
+              created: 1780673321475
+              modified: 1780675188608
+              isPrivate: false
+              description: ""
+              sortKey: -1780673319446
+            method: GET
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: localhost:3000/api/productos
+            name: Crear
+            meta:
+              id: req_0627ff3f096b48e788981a137bb507ec
+              created: 1780673321476
+              modified: 1780673321476
+              isPrivate: false
+              description: ""
+              sortKey: -1780673319445
+            method: POST
+            body:
+              mimeType: application/json
+              text: '{"nombre": "Pizza Napolitana", "precio": 4500.00, "stock": 20,
+                "categoriaId": 1}'
+            headers:
+              - name: Content-Type
+                value: application/json
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: localhost:3000/api/productos/3
+            name: Actualizar
+            meta:
+              id: req_bee61c3f1f4d4c4faf8590c9a7cf4ccb
+              created: 1780673321477
+              modified: 1780675213803
+              isPrivate: false
+              description: ""
+              sortKey: -1780673319444
+            method: PUT
+            body:
+              mimeType: application/json
+              text: '{"precio": 4800.00, "stock": 15}'
+            headers:
+              - name: Content-Type
+                value: application/json
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: localhost:3000/api/productos/1
+            name: Eliminar
+            meta:
+              id: req_cb19ee5853e74c37bd3644c144e662be
+              created: 1780673321478
+              modified: 1780673321478
+              isPrivate: false
+              description: ""
+              sortKey: -1780673319443
+            method: DELETE
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+      - name: Clientes
+        meta:
+          id: fld_b4a546e70f52479abb8592d306b0e6ad
+          created: 1780673321479
+          modified: 1780673321479
+          sortKey: -1780673319442
+          description: ""
+        children:
+          - url: localhost:3000/api/clientes/4
+            name: Obtener uno (con direcciones)
+            meta:
+              id: req_50f5ea72d48c419ea054c6ce839a8e19
+              created: 1780673321480
+              modified: 1780675263310
+              isPrivate: false
+              description: ""
+              sortKey: -1780673319440
+            method: GET
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: localhost:3000/api/clientes
+            name: Listar todos
+            meta:
+              id: req_885d67e0ac0447b69c6da927d0173492
+              created: 1780673321480
+              modified: 1780673321480
+              isPrivate: false
+              description: ""
+              sortKey: -1780673319441
+            method: GET
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: localhost:3000/api/clientes
+            name: Crear
+            meta:
+              id: req_695c507c82534945835b5f4d81074eb0
+              created: 1780673321481
+              modified: 1780673321481
+              isPrivate: false
+              description: ""
+              sortKey: -1780673319439
+            method: POST
+            body:
+              mimeType: application/json
+              text: '{"nombre": "Esteban", "apellido": "Quito", "email": "esteban@correo.com",
+                "telefono": "11223344"}'
+            headers:
+              - name: Content-Type
+                value: application/json
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: localhost:3000/api/clientes/17
+            name: Actualizar
+            meta:
+              id: req_0e28438721db49e9b589e0deb48a0b51
+              created: 1780673321483
+              modified: 1780675273813
+              isPrivate: false
+              description: ""
+              sortKey: -1780673319438
+            method: PUT
+            body:
+              mimeType: application/json
+              text: '{"telefono": "55667788"}'
+            headers:
+              - name: Content-Type
+                value: application/json
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: localhost:3000/api/clientes/1
+            name: Eliminar
+            meta:
+              id: req_36a42ed2749e467f99e3f78af775009d
+              created: 1780673321484
+              modified: 1780675285938
+              isPrivate: false
+              description: ""
+              sortKey: -1780673319437
+            method: DELETE
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+      - name: Pedidos
+        meta:
+          id: fld_41340e84e37d43e9825979af8879475b
+          created: 1780673321485
+          modified: 1780673321485
+          sortKey: -1780673319436
+          description: ""
+        children:
+          - url: localhost:3000/api/pedidos
+            name: Listar todos (Admin)
+            meta:
+              id: req_19269c70deb74f4c831fcb01c8d73d7a
+              created: 1780673321486
+              modified: 1780673321486
+              isPrivate: false
+              description: ""
+              sortKey: -1780673319435
+            method: GET
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: localhost:3000/api/pedidos/8
+            name: Ver detalle completo
+            meta:
+              id: req_f10a5829bf1a41c2bddcb1035b53f1b2
+              created: 1780673321487
+              modified: 1780675525265
+              isPrivate: false
+              description: ""
+              sortKey: -1780673319434
+            method: GET
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: localhost:3000/api/pedidos
+            name: Crear pedido con items
+            meta:
+              id: req_fff800ed044f4f79b25e103ad1786ad7
+              created: 1780673321488
+              modified: 1780675502039
+              isPrivate: false
+              description: ""
+              sortKey: -1780673319433
+            method: POST
+            body:
+              mimeType: application/json
+              text: |-
+                {
+                  "clienteId": 3,
+                  "subtotal": 169.99,
+                  "total": 169.99,
+                  "items": [
+                    {
+                      "productoId": 4,
+                      "cantidad": 2,
+                      "precioUnitario": 25.99
+                    },
+                 {
+                      "productoId": 5,
+                      "cantidad": 1,
+                      "precioUnitario": 120.00
+                    }
+                  ]
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: localhost:3000/api/pedidos/8/estado
+            name: Actualizar Estado (Admin)
+            meta:
+              id: req_05acc94bd70949f991dfec276b25e6c3
+              created: 1780673321489
+              modified: 1780675611122
+              isPrivate: false
+              description: ""
+              sortKey: -1780673319432
+            method: PATCH
+            body:
+              mimeType: application/json
+              text: '{"estado": "preparando"}'
+            headers:
+              - name: Content-Type
+                value: application/json
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: localhost:3000/api/pedidos/5
+            name: Eliminar
+            meta:
+              id: req_b89998df49ed4806905246519c80bf11
+              created: 1780673321490
+              modified: 1780675627921
+              isPrivate: false
+              description: ""
+              sortKey: -1780673319431
+            method: DELETE
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+      - name: Administradores
+        meta:
+          id: fld_0e9fec1e13ba4e6c9e54d2af6e6232a6
+          created: 1780673321491
+          modified: 1780673321491
+          sortKey: -1780673319430
+          description: ""
+        children:
+          - url: localhost:3000/api/usuarios-admin
+            name: Listar todos
+            meta:
+              id: req_c09ac3afeca841f787d25d260040738c
+              created: 1780673321492
+              modified: 1780673321492
+              isPrivate: false
+              description: ""
+              sortKey: -1780673319429
+            method: GET
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: localhost:3000/api/usuarios-admin
+            name: Crear nuevo Admin
+            meta:
+              id: req_e850f64636ec43d694996cfc0c36422f
+              created: 1780673321493
+              modified: 1780673321493
+              isPrivate: false
+              description: ""
+              sortKey: -1780673319428
+            method: POST
+            body:
+              mimeType: application/json
+              text: '{"nombre": "Admin2", "apellido": "Test", "email": "admin2@tp4.com",
+                "password": "secret123"}'
+            headers:
+              - name: Content-Type
+                value: application/json
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_3de0e990a1950f7e40d6d0a748731551964c1202
+    created: 1780671142178
+    modified: 1780671142178
+environments:
+  name: Variables
+  meta:
+    id: env_e1d0e372f08d47f69e3bd92d5cee9fb1
+    created: 1780671142008
+    modified: 1780671142008
+    isPrivate: false
+  data:
+    base_url: localhost:3000/api

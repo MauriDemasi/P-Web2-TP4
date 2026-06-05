@@ -1,0 +1,64 @@
+{
+	"info": {
+		"_postman_id": "78a9c2b4-7d5e-4e94-b78f-aec80b3d5b8f",
+		"name": "TP4 - API E-Commerce Completa",
+		"description": "Colección completa heredada de Insomnia con todos los métodos CRUD para el TP4.",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+	},
+	"item": [
+		{
+			"name": "Categorías",
+			"item": [
+				{ "name": "Listar todas", "request": { "method": "GET", "url": "localhost:3000/api/categorias" } },
+				{ "name": "Obtener una", "request": { "method": "GET", "url": "localhost:3000/api/categorias/18" } },
+				{ "name": "Crear", "request": { "method": "POST", "header": [{ "key": "Content-Type", "value": "application/json" }], "body": { "mode": "raw", "raw": "{\"nombre\": \"Instrumentos Músicales\", \"descripcion\": \"Todo para tu hobbie\"}" }, "url": "localhost:3000/api/categorias" } },
+				{ "name": "Actualizar", "request": { "method": "PUT", "header": [{ "key": "Content-Type", "value": "application/json" }], "body": { "mode": "raw", "raw": "{ \"descripcion\": \"Nacionales e Importados\"}" }, "url": "localhost:3000/api/categorias/5" } },
+				{ "name": "Eliminar", "request": { "method": "DELETE", "url": "localhost:3000/api/categorias/125" } }
+			]
+		},
+		{
+			"name": "Productos",
+			"item": [
+				{ "name": "Listar todos", "request": { "method": "GET", "url": "localhost:3000/api/productos" } },
+				{ "name": "Obtener uno", "request": { "method": "GET", "url": "localhost:3000/api/productos/4" } },
+				{ "name": "Crear", "request": { "method": "POST", "header": [{ "key": "Content-Type", "value": "application/json" }], "body": { "mode": "raw", "raw": "{\"nombre\": \"Pizza Napolitana\", \"precio\": 4500.00, \"stock\": 20, \"categoriaId\": 1}" }, "url": "localhost:3000/api/productos" } },
+				{ "name": "Actualizar", "request": { "method": "PUT", "header": [{ "key": "Content-Type", "value": "application/json" }], "body": { "mode": "raw", "raw": "{\"precio\": 4800.00, \"stock\": 15}" }, "url": "localhost:3000/api/productos/3" } },
+				{ "name": "Eliminar", "request": { "method": "DELETE", "url": "localhost:3000/api/productos/1" } }
+			]
+		},
+		{
+			"name": "Clientes",
+			"item": [
+				{ "name": "Listar todos", "request": { "method": "GET", "url": "localhost:3000/api/clientes" } },
+				{ "name": "Obtener uno (con direcciones)", "request": { "method": "GET", "url": "localhost:3000/api/clientes/4" } },
+				{ "name": "Crear", "request": { "method": "POST", "header": [{ "key": "Content-Type", "value": "application/json" }], "body": { "mode": "raw", "raw": "{\"nombre\": \"Esteban\", \"apellido\": \"Quito\", \"email\": \"esteban@correo.com\", \"telefono\": \"11223344\"}" }, "url": "localhost:3000/api/clientes" } },
+				{ "name": "Actualizar", "request": { "method": "PUT", "header": [{ "key": "Content-Type", "value": "application/json" }], "body": { "mode": "raw", "raw": "{\"telefono\": \"55667788\"}" }, "url": "localhost:3000/api/clientes/17" } },
+				{ "name": "Eliminar", "request": { "method": "DELETE", "url": "localhost:3000/api/clientes/1" } }
+			]
+		},
+		{
+			"name": "Pedidos",
+			"item": [
+				{ "name": "Listar todos (Admin)", "request": { "method": "GET", "url": "localhost:3000/api/pedidos" } },
+				{ "name": "Ver detalle completo", "request": { "method": "GET", "url": "localhost:3000/api/pedidos/8" } },
+				{ "name": "Crear pedido con items", "request": { "method": "POST", "header": [{ "key": "Content-Type", "value": "application/json" }], "body": { "mode": "raw", "raw": "{\n  \"clienteId\": 3,\n  \"subtotal\": 169.99,\n  \"total\": 169.99,\n  \"items\": [\n    {\n      \"productoId\": 4,\n      \"cantidad\": 2,\n      \"precioUnitario\": 25.99\n    },\n    {\n      \"productoId\": 5,\n      \"cantidad\": 1,\n      \"precioUnitario\": 120.00\n    }\n  ]\n}" }, "url": "localhost:3000/api/pedidos" } },
+				{ "name": "Actualizar Estado (Admin)", "request": { "method": "PATCH", "header": [{ "key": "Content-Type", "value": "application/json" }], "body": { "mode": "raw", "raw": "{\"estado\": \"preparando\"}" }, "url": "localhost:3000/api/pedidos/8/estado" } },
+				{ "name": "Eliminar", "request": { "method": "DELETE", "url": "localhost:3000/api/pedidos/5" } }
+			]
+		},
+		{
+			"name": "Administradores",
+			"item": [
+				{ "name": "Listar todos", "request": { "method": "GET", "url": "localhost:3000/api/usuarios-admin" } },
+				{ "name": "Crear nuevo Admin", "request": { "method": "POST", "header": [{ "key": "Content-Type", "value": "application/json" }], "body": { "mode": "raw", "raw": "{\"nombre\": \"Admin2\", \"apellido\": \"Test\", \"email\": \"admin2@tp4.com\", \"password\": \"secret123\"}" }, "url": "localhost:3000/api/usuarios-admin" } }
+			]
+		},
+		{
+			"name": "Admin Dashboard",
+			"request": { "method": "GET", "url": "localhost:3000/api/admin/dashboard" }
+		}
+	],
+	"variable": [
+		{ "key": "base_url", "value": "localhost:3000/api" }
+	]
+}
